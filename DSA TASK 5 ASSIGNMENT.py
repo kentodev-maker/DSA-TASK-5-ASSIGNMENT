@@ -1,6 +1,7 @@
 from collections import deque
 
 
+
 def bfs(graph: dict[str, list[str]], start: str) -> list[str]:
     visited = {start}
     queue = deque([start])
